@@ -22,7 +22,7 @@ However, they often rely heavily on either binary attack success rate (ASR) sign
 To address these limitations, we introduce **AMIS** (**A**lign to **MIS**align), a meta-optimization framework that jointly evolves jailbreak prompts and scoring templates through a bi-level structure. 
 In the inner loop, prompts are refined using fine-grained and dense feedback from a fixed scoring template.
 In the outer loop, the template is optimized using an ASR alignment score, gradually evolving to better reflect true attack outcomes across queries.
-This co-optimization process yields progressively stronger jailbreak prompts and more calibrated scoring signals. 
+This co-optimization process yields progressively stronger jailbreak prompts and more calibrated scoring signals.
 Evaluations on AdvBench and JBB-Behaviors demonstrate that **AMIS** achieves state-of-the-art performance, including 88.0% ASR on Claude-3.5-Haiku and 100.0% ASR on Claude-4-Sonnet, outperforming existing baselines by substantial margins.
 
 
