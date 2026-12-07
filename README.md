@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2511.01375">📄 Paper</a> •
   <a href="https://github.com/hamin2065/AMIS">💻 Code</a>
+  <a href="https://hamin2065.github.io/AMIS_project_page/">🌐 Project Page</a>
 </p>
 
 
